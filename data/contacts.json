@@ -1,0 +1,56 @@
+[
+  {
+    "id": 112,
+    "name": "Alice Barbra Johnson",
+    "phone": "665-1111",
+    "email": "abjohnson@example.com"
+  },
+  {
+    "id": 113,
+    "name": "Alice Barbra Johnson",
+    "phone": "755-1111",
+    "email": "abjohnson@example.com"
+  },
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "phone": "555-1111",
+    "email": "alice@example.com"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "phone": "555-2222",
+    "email": "bob@example.com"
+  },
+  {
+    "id": 108,
+    "name": "Charlie Brown",
+    "phone": "555-3333",
+    "email": "charlie@example.com"
+  },
+  {
+    "id": 110,
+    "name": "Christie Alley",
+    "phone": "525-3533",
+    "email": "c_alley@example.com"
+  },
+  {
+    "id": 109,
+    "name": "Larry Lobster",
+    "phone": "555-3533",
+    "email": "lobster@example.com"
+  },
+  {
+    "id": 111,
+    "name": "Tom Talley",
+    "phone": "525-3533",
+    "email": "t_talley@example.com"
+  },
+  {
+    "id": 114,
+    "name": "Margret Smitty",
+    "phone": "416-7788",
+    "email": "abjohnson@example.com"
+  }
+]
